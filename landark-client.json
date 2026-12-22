@@ -1,0 +1,1 @@
+{"client_id":"https://landarkxyz.github.io/landark-client.json","client_name":"landark","redirect_uris":["https://agent.meta.ai/api/hatch/oauth/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"account:read"}
